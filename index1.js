@@ -43,7 +43,7 @@ console.log(highestsalary)
 // summary age employee age
 const summary = {
     totalEmployees: employees.length,
-    salary: employees.reduce((sum, e) => sum + e.salary, 0)/ employees.length,
+    salary: employees.reduce((sum, e) => sum + e.salary, 0),
     youngestAge: Math.min(...employees.map(e => e.age))
 };
 console.log(summary);
